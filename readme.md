@@ -289,7 +289,7 @@ The main menu has **6 pages**:
 | Page | Buttons |
 |---|---|
 | **1** | OnionShare Chat, File Receive, File Send, Nmap |
-| **2** | SMS Bomber*, MAC Changer, Dir Scan, WHOIS |
+| **2** | MAC Changer, Dir Scan, WHOIS |
 | **3** | DNS, Sub Enum, HTTP Headers, SSL Cert |
 | **4** | IP Info, Reverse IP, Tech Stack, Wayback |
 | **5** | Robots.txt, Sitemap.xml, Sec Headers, Port Check |
